@@ -1,3 +1,5 @@
+- A product delivery app that helps customer locate the stores around and place order
+
 - used tech: React Native, Django, Mysql
 
 - App preview
