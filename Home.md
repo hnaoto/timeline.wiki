@@ -5,8 +5,7 @@
 - [RP](https://github.com/hnaoto/timeline/wiki/rp)(React Native Delivery app)
 - Heroes "API"(NodeJS Web Crawler)
 - Twice (Django Capstone Project) 
-- SimpleChat (NodeJS real time chat app)
-- [SimpleChat](https://github.com/hnaoto/timeline/wiki/simplechat)(Web Design and Front End)
+- [SimpleChat](https://github.com/hnaoto/timeline/wiki/simplechat)(NodeJS real time chat app)
 
 
 ##2015
