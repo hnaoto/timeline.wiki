@@ -15,13 +15,11 @@
 ##2016
 
 
-- SimpleChat
+- SimpleChat (NodeJS real time chat app)
 
 - Twice (Capstone Project django) 
 
-
-
-- Heroes "API"(Node JS Web Crawler)
+- Heroes "API"(NodeJS Web Crawler)
 
 - RP (React Native Delivery app)
 
