@@ -1,36 +1,15 @@
 
+##2014
+
+- what I have built up at this point is fairly horrible.
+
 
 ##2015
 
 - Zerg (Web Design and Front End)
-
-
-
-
-![](https://raw.githubusercontent.com/hnaoto/timeline/master/images/sc_1.png)
-
-![](https://github.com/hnaoto/timeline/blob/master/images/sc_2.png?raw=true)
-
-
-- Security Witness(School Project)
-
-
-
-[Demo](https://salty-gorge-57765.herokuapp.com/)
-
-
-
-
-
-
-
-- Looking For Lunch
-
-
-
-
-
-- ISA
+- Security Witness(School Project Django)
+- Looking For Lunch (Blizzard CAPPS app) 
+- ISA (School Project)
 
 
 ##2016
