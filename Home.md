@@ -15,4 +15,30 @@
 
 
 
+- Looking For Lunch
+
+
+
+
+
+- ISA
+
+
+##2016
+
+
+- Twice (Capstone Project) 
+
+
+
+
+
+- RP (React Native Delivery app)
+
+
+
+
+
+
+
 
