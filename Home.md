@@ -1,10 +1,10 @@
 
 ##2016
 
-- Takokun (Automation Grading Tool)
+- Takokun (NoeJs Automation Grading Tool)
 - RP (React Native Delivery app)
 - Heroes "API"(NodeJS Web Crawler)
-- Twice (Capstone Project django) 
+- Twice (Django Capstone Project) 
 - SimpleChat (NodeJS real time chat app)
 
 
