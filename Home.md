@@ -27,14 +27,18 @@
 ##2016
 
 
+- SimpleChat
+
 - Twice (Capstone Project) 
 
 
 
-
+- Heroes "API"(Web Scrawler)
 
 - RP (React Native Delivery app)
 
+
+- Takokun (Automation Grading Tool)
 
 
 
