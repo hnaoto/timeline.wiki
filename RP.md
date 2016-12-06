@@ -1,4 +1,3 @@
-##RP 
 - used tech: React Native, Django, Mysql
 
 - App preview
