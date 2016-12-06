@@ -13,8 +13,8 @@
 
 - ISA (School Docker Django Project)
 - Looking For Lunch (Blizzard CAPPS app) 
-- Security Witness(School Django Project)
-- Zerg (Web Design and Front End)
+- [Security Witness](https://github.com/hnaoto/timeline/wiki/sw)
+- [Zerg](https://github.com/hnaoto/timeline/wiki/zerg)(Web Design and Front End)
 
 
 
