@@ -1,0 +1,3 @@
+- used tech: NodeJS, mongoDB, jQuery
+- demo
+- preview
