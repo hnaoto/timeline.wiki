@@ -1,2 +1,2 @@
-- 
 - Backstory: I was playing around with AngularJS last summer and tried to put up a quick and dirty search page which required JSON data of all the heroes. It turns out there was no official WEB API for me to retrieve data at that point, so I collected data by hand at first. The progress was really tedious and not efficient. I happened to see a tutorial of web crawler online. Then I thought might be a good idea to write a crawler to collect data automatically.  It could only collect basic information from http://us.battle.net/heroes/en/ at first. According to my friends, http://www.heroesfire.com/ has some useful guides and details. I started working on collecting data from HeroesFire.
+- Tech used: NodeJS
