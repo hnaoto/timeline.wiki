@@ -2,6 +2,8 @@
 
 - used tech: React Native, Django, Mysql
 
+- source code: Although it is a personal project, the ownership will be changed later. I could not release the code.
+
 - App preview
 
 ![](https://github.com/hnaoto/timeline/blob/master/images/rp_1.png?raw=true)
