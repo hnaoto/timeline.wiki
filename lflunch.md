@@ -1,3 +1,3 @@
-- used tech: ASP.NET, SQL, CSS+HTML, jQuery
-- interal url: [ http://lflunch.corp.blizzard.net/]( http://lflunch.corp.blizzard.net/)
-- preview:
+- Used Tech: ASP.NET, SQL, CSS+HTML, jQuery
+- Interal url: [ http://lflunch.corp.blizzard.net/]( http://lflunch.corp.blizzard.net/)
+- Preview:
