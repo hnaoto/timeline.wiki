@@ -1,0 +1,2 @@
+- Used Tech: Djano, mysql
+- tools: travis
