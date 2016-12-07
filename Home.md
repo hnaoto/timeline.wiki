@@ -20,7 +20,7 @@
 
 ##2014
 
-- what I have built up at this point is fairly horrible.
+- What I have built up at this point is fairly horrible from the computer science perspective.
 
 
 
