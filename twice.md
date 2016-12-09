@@ -1,2 +1,3 @@
 - Used Tech: Djano, mysql
-- tools: travis
+- tools: Travis
+- Backstory: The goal of the capstone project is to build up a web app helps local non-profit organization. Our product provides a more private and convenient and efficient solution for  the thrift-shop Twice to manage the volunteers, schedule, mails.
