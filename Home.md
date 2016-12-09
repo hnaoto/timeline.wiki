@@ -11,7 +11,7 @@
 ##2015
 
 
-- ISA (School Docker Django Project)
+- ISA (Docker Django School Project)
 - [Looking For Lunch](https://github.com/hnaoto/timeline/wiki/Security-Witness)(Blizzard CAPPS app) 
 - [Security Witness](https://github.com/hnaoto/timeline/wiki/Security-Witness)(Django School Project)
 - [Zerg](https://github.com/hnaoto/timeline/wiki/zerg)(Web Design and Front End)
