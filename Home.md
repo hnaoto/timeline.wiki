@@ -1,7 +1,7 @@
 
 ##2016
-- [Heroes "API"](https://github.com/hnaoto/timeline/wiki/heroes)(NodeJS Web Crawler)(ACTIVE)
-- [Takokun](https://github.com/hnaoto/timeline/wiki/takokun)(NodeJs Automation Grading Tool) (ACTIVE)
+- [Heroes "API"](https://github.com/hnaoto/timeline/wiki/heroes)(NodeJS Web Crawler)(**ACTIVE**)
+- [Takokun](https://github.com/hnaoto/timeline/wiki/takokun)(NodeJs Automation Grading Tool) (**ACTIVE**)
 - [RP](https://github.com/hnaoto/timeline/wiki/rp)(React Native Delivery app)
 - [Twice](https://github.com/hnaoto/timeline/wiki/twice) (Django Capstone Project) 
 - [SimpleChat](https://github.com/hnaoto/timeline/wiki/simplechat)(NodeJS real time chat app)
