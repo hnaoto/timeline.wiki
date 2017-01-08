@@ -1,6 +1,23 @@
 
-##2016
+#Reading
 - [Techo(cs reading journal)](https://github.com/hnaoto/techo/issues) (**ACTIVE**)
+It covers the books I have been reading and specific tech that I looked into. For example, what is process.nextTick() in Node. 
+
+##Reading List: 
+- Refactoring, Improving the Design of Existing Code
+- Head First Design Patterns
+- Clean Code
+- NodeJS in Practice
+- Learning React Native (Complete)
+- CSS Secrets 
+- NodeJS in Action (Complete)
+- Document Scripting (Complete)
+
+
+
+#Projects & Work
+
+##2016
 - [Heroes "API"](https://github.com/hnaoto/timeline/wiki/heroes)(NodeJS Web Crawler)(**ACTIVE**)
 - [Takokun](https://github.com/hnaoto/timeline/wiki/takokun)(NodeJs Automation Grading Tool) (**ACTIVE**)
 - [RP](https://github.com/hnaoto/timeline/wiki/rp)(React Native Delivery app)(**SEMI-ACTIVE**)
