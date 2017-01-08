@@ -13,7 +13,7 @@ It covers the books I have been reading and specific tech that I looked into. Fo
 - CSS Secrets 
 - NodeJS in Action (Complete)
 - Document Scripting (Complete)
-
+These list excludes academic material. It presents the filed, the techs and the topics that I am have been trying to explode.
 
 
 #Projects & Work
