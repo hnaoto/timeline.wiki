@@ -1,6 +1,7 @@
 
 #Reading
 - [Techo(cs reading journal)](https://github.com/hnaoto/techo/issues) (**ACTIVE**)
+
 It covers the books I have been reading and specific tech that I looked into. For example, what is process.nextTick() in Node. 
 
 ##Reading List: 
