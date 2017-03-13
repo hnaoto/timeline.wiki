@@ -28,7 +28,7 @@ These list excludes academic material. It presents the filed, the techs and the 
 
 ##2015
 
-- [BookTracker](https://github.com/hnaoto/BookTracker-Alpha)(Andoid App)
+- [BookTracker](https://github.com/hnaoto/BookTracker-Alpha)(Android App)
 - ISA (Docker Django School Project)
 - [Looking For Lunch](https://github.com/hnaoto/timeline/wiki/Security-Witness)(ASP.NET web app / CAPPS) 
 - [Security Witness](https://github.com/hnaoto/timeline/wiki/Security-Witness)(Django School Project)
