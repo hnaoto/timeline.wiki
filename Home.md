@@ -1,4 +1,4 @@
-
+**^ ^ Greetings, thanks for visiting. The following contents are the readings and projects I have been working on. Please feel free to leave me a message in the _ISSUES_, if you have any question or concern. I am happy to share skills, thoughts, interests of these techs.**
 
 ## Reading Journal
 - [Techo(cs reading journal)](https://github.com/hnaoto/techo/issues) (**ACTIVE**)
