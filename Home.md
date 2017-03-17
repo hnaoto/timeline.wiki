@@ -21,12 +21,12 @@ This list excludes academic material. It presents the filed, the techs and the t
 
 # Projects & Work
 
-## 2016
-
+## 2017
 ![](https://raw.githubusercontent.com/hnaoto/timeline/master/images/heroesfire.png)
-
 - [Heroes "API"](https://github.com/hnaoto/timeline/wiki/heroes)(NodeJS Web Crawler)(**ACTIVE**)
 - [Takokun](https://github.com/hnaoto/timeline/wiki/takokun)(NodeJs Automation Grading Tool) (**ACTIVE**)
+
+## 2016
 - [RP](https://github.com/hnaoto/timeline/wiki/rp)(React Native Delivery app)(**SEMI-ACTIVE**)
 - [Twice](https://github.com/hnaoto/timeline/wiki/twice) (Django Capstone Project) 
 - [SimpleChat](https://github.com/hnaoto/timeline/wiki/simplechat)(NodeJS real time chat app)
