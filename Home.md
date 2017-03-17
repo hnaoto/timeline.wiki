@@ -1,10 +1,10 @@
 
-#Reading
+## Reading Journal
 - [Techo(cs reading journal)](https://github.com/hnaoto/techo/issues) (**ACTIVE**)
 
 It covers the books I have been reading and specific tech that I looked into. For example, what is process.nextTick() in Node. 
 
-##Reading List: 
+## Reading List: 
 - Refactoring, Improving the Design of Existing Code
 - Head First Design Patterns
 - Clean Code
@@ -13,7 +13,7 @@ It covers the books I have been reading and specific tech that I looked into. Fo
 - CSS Secrets 
 - NodeJS in Action (Complete)
 - Document Scripting (Complete)
-These list excludes academic material. It presents the filed, the techs and the topics that I am have been trying to explode.
+This list excludes academic material. It presents the filed, the techs and the topics that I am have been trying to explode.
 
 
 #Projects & Work
@@ -26,7 +26,7 @@ These list excludes academic material. It presents the filed, the techs and the 
 - [SimpleChat](https://github.com/hnaoto/timeline/wiki/simplechat)(NodeJS real time chat app)
 
 
-##2015
+## 2015
 
 - [BookTracker](https://github.com/hnaoto/BookTracker-Alpha)(Android App)
 - ISA (Docker Django School Project)
@@ -36,7 +36,7 @@ These list excludes academic material. It presents the filed, the techs and the 
 
 
 
-##2014
+## 2014
 
 - What I have built up at this point is fairly horrible from computer science perspective.
 
