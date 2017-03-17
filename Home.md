@@ -21,9 +21,10 @@ This list excludes academic material. It presents the filed, the techs and the t
 
 # Projects & Work
 
-
-![](https://raw.githubusercontent.com/hnaoto/timeline/master/images/reading.png)
 ## 2016
+
+![](https://raw.githubusercontent.com/hnaoto/timeline/master/images/heroesfire.png)
+
 - [Heroes "API"](https://github.com/hnaoto/timeline/wiki/heroes)(NodeJS Web Crawler)(**ACTIVE**)
 - [Takokun](https://github.com/hnaoto/timeline/wiki/takokun)(NodeJs Automation Grading Tool) (**ACTIVE**)
 - [RP](https://github.com/hnaoto/timeline/wiki/rp)(React Native Delivery app)(**SEMI-ACTIVE**)
