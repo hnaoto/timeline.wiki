@@ -21,6 +21,8 @@ This list excludes academic material. It presents the filed, the techs and the t
 
 # Projects & Work
 
+
+![](https://raw.githubusercontent.com/hnaoto/timeline/master/images/reading.png)
 ## 2016
 - [Heroes "API"](https://github.com/hnaoto/timeline/wiki/heroes)(NodeJS Web Crawler)(**ACTIVE**)
 - [Takokun](https://github.com/hnaoto/timeline/wiki/takokun)(NodeJs Automation Grading Tool) (**ACTIVE**)
@@ -30,6 +32,9 @@ This list excludes academic material. It presents the filed, the techs and the t
 
 
 ## 2015
+
+
+![](https://github.com/hnaoto/timeline/blob/master/images/lfl_1.png)
 
 - [BookTracker](https://github.com/hnaoto/BookTracker-Alpha)(Android App)
 - ISA (Docker Django School Project)
