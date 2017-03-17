@@ -5,7 +5,9 @@
 
 It covers the books I have been reading and specific tech that I looked into. For example, what is process.nextTick() in Node. 
 
-## Reading List: 
+## Reading List:
+
+![](https://raw.githubusercontent.com/hnaoto/timeline/master/images/reading.png)
 - Refactoring, Improving the Design of Existing Code
 - Head First Design Patterns
 - Clean Code
